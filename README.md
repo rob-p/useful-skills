@@ -3,6 +3,7 @@
 
 - https://github.com/blader/humanizer
 - https://github.com/conorbronsdon/avoid-ai-writing
+- https://github.com/rob-p/useful-skills/tree/main/writing/no-object-verb
 
 ### Figure and image associated skills
 
